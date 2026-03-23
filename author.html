@@ -1,0 +1,127 @@
+<?php
+$tabname = "Author";
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- <title>Attendence ManAgement system</title> -->
+</head>
+<body>
+    <!-- <h1 class="text-center">Hello world</h1> -->
+    <section class="home">
+        <?php   
+        require "header.php"
+        ?>
+
+         
+<style>
+
+@media screen and (max-width: 1048px){
+   #xc{
+           
+             margin-left: 180px;
+             margin-top: 150px;
+             position: absolute;
+            
+   }
+   #xv{
+           
+           margin-left: 180px;
+           margin-top: 360px;
+           position: absolute;
+           
+          
+ }
+}
+@media screen and (max-width: 884px){
+    #xc{
+        margin-left: 75px;
+        width: 80%;
+    }
+    #xv{
+           
+           margin-left: 75px;
+           width: 80%;
+}
+#imageri{
+    display: none;
+}
+@media screen and (max-width: 524px){
+    #xc{
+        margin-left: 50px;
+    }
+    #xv{
+        margin-left: 50px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+
+
+<div class="cntnr" id="xc">
+    <div class="hoveredimAge">
+
+        <img src="img/avart2.png" alt="Avatar" class="hoveredimg" id="imageri" >
+        <!-- <div class="middle">
+            <div class="text">Contact Me</div>
+        </div> -->
+    </div>
+    <div class="table">
+        <table class="table text-light" >
+            <tr> <th>Names: </th> <td>Nsabimana J. Remy</td></tr>
+            <tr> <th>Age: </th> <td>Calculting.. <div class="spinner-border spinner-border-sm"></td></tr>
+            <tr> <th>Level: </th> <td>Expert</td></tr>
+            <tr> <th>Languages: </th> <td>7 L</td></tr>
+            <tr> <th class="pt-3">Portifolio: </th> <td><a href="http://portfolio-remy-one.vercel.app/" class="btn text-light btn-success" target="_blank">Open Portifolio</a></td></tr>
+        </table>
+    </div>
+  
+
+</div>
+
+<br>
+<br> <br>
+
+<div class="cntnr1" id="xv">
+    <div class="hoveredimAge">
+
+        <img src="img/avart2.png" alt="Avatar" class="hoveredimg" id="imageri">
+        <!-- <div class="middle">
+            <div class="text">Contact Me</div>
+        </div> -->
+    </div>
+    <div class="table">
+        <table class="table text-light" >
+            <tr> <th>Names: </th> <td>Remyboi</td></tr>
+            <tr> <th>Age: </th> <td>Calculting.. <div class="spinner-border spinner-border-sm"></div> </td></tr>
+            <tr> <th>Level: </th> <td>Expert</td></tr>
+            <tr> <th>Languages: </th> <td>5 L</td></tr>
+            <tr> <th class="pt-3">Portifolio: </th> <td><a href="http://remyboi-portfolio-editor--jeanremynsabimana.replit.app/" class="btn text-light btn-success" target="_blank">Open Portifolio</a></td></tr>
+        </table>
+    </div><br><br><br><br>
+  
+
+</div>
+<button style="border-radius: 8px;">
+<a href="index.html">Go Back</a>
+</button>
+
+
+
+
+        </section>
+
+<script src="bootstrap/js/bootstrap.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<?php
+$tabname = "Contact us"
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @media screen and (min-width: 1228px){
+             
+            #xb{
+                display: block;
+            }
+            #form1{
+                display: none;
+            }
+        }
+        @media screen and (max-width: 1228px){
+             
+             #xb{
+                 display: none;
+             }
+             #form1{
+                 display: block;
+             }
+         }
+    </style>
+    <!-- <title>Attendence Management system</title> -->
+</head>
+<body>
+    <!-- <h1 class="text-center">Hello world</h1> -->
+    <section class="home">
+        <?php   
+        require "header.php"
+        ?>
+        <div id="xb">
+        <form action="#" id="contactform" class="form text-light">   
+            <h1 class="text-warning text-center pe-5">Get touch with us, Contact us!!</h1>
+        <div class="row">
+
+        <div class="col-4">
+
+        
+       
+        <br><br>
+        <label for="c_fname">First Name:</label>  <br>
+        <input type="text" name="c_fname" id="" required> <br><br>
+        <label for="c_lname">Last Name:</label>  <br>
+        <input type="text" name="c_lname" id="" required> <br><br>
+        <label for="c_email">Email:</label>  <br>
+        <input type="text" name="c_email" id="" required> <br>
+        </div>
+
+        
+        <div class="col-4">
+            <br> 
+            <label for="c_message">Message:</label>  <br><br>
+            <textarea name="c_message" id="" cols="34" rows="8" required></textarea>  <br>
+        </div>
+
+    </div>    
+    <input class="btn btn-warning mt-4 w-75" type="submit" value="Get touch">
+        </form>
+        </div> <br><br> <br><br>
+        <div class="form" id="form1">
+            <form action="#" method="post">
+                <h1 class="text-warning text-center pe-5">Get touch with us, Contact us!!</h1><br>
+                <label for="c_fname">First Name:</label>  <br>
+        <input class="form-control" type="text" name="c_fname" id="" required> <br>
+        <label for="c_lname">Last Name:</label>  <br>
+        <input class="form-control" type="text" name="c_lname" id="" required> <br> 
+        <label for="c_email">Email:</label>
+        <input class="form-control" type="text" name="c_email" id="" required> <br>
+        <label for="c_message">Message:</label>  <br>
+        <textarea class="form-control" name="c_message" id="" cols="40%" rows="2" required></textarea> 
+        <input class="btn btn-warning mt-4 w-100" type="submit" value="Get touch">
+
+
+            </form>
+        </div>
+
+        <button style="border-radius: 8px;">
+<a href="index.html">Go Back</a>
+</button>
+
+         
+
+
+
+
+
+        </section>
+
+<script src="bootstrap/js/bootstrap.js"></script>
+</body>
+</html>

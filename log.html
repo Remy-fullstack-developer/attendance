@@ -1,0 +1,68 @@
+<?php
+$tabname = "Log in"
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- <title>Attendence Management system</title> -->
+</head>
+<body>
+    <!-- <h1 class="text-center">Hello world</h1> -->
+    <section class="home">
+        <?php   
+        require "header.php"
+        ?>
+          <h1 id="centered">Arleady user? Log In here</h1>
+         
+
+          <form action="#" method="post">
+             <div class="form">
+               <br>
+               <h4>Login Now!</h4><br>
+            <label for="Username" class="label">Username</label><br>
+            <input type="text" class="form-control pass" style="width: 60%;" name="username">
+            <img src="icon/user30px.png" alt="usericon" class="icon">
+            <br>
+            <label for="password" class="label">Enter Password</label><br>
+            <input type="password" name="password" class="form-control pass" style="width: 60%;" id="pass1">
+            <img src="icon/show30px.png" alt="password icon" class="icon" onclick="send1()" id="hide">
+            <img src="icon/hide30px.png" alt="password icon" class="icon2"  id="show" onclick="send2()" style="display: none;">
+            <br>
+            <button name="submit" class="btn btn-primary label">Login</button><br><br>
+            <a href="#" class="label">forget Password</a><br>
+
+            <br>
+          </div>
+          </form>
+
+
+        </section>
+
+<script>
+  function send1() {
+    document.getElementById('pass1').type="text";
+    document.getElementById('show').style.display="block";
+    document.getElementById('hide').style.display="none";
+  }
+  function send2(){
+     document.getElementById('pass1').type='password';
+     document.getElementById('show').style.display="none";
+    document.getElementById('hide').style.display="block";
+
+  }
+</script>
+
+
+
+        </section>
+
+<script src="bootstrap/js/bootstrap.js"></script>
+</body>
+</html>

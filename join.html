@@ -1,0 +1,200 @@
+<?php
+$tabname = "Join us today"
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      @media screen and (min-width: 1206px){
+        .small-form{
+          display: none;
+        }
+      }
+      @media screen and (max-width: 1206px){
+        .small-form{
+          display: block;
+        }
+        #large-screen{
+          display: none;
+        }
+      }
+      .icon6{
+        position: absolute;
+        background-color: aqua;
+        margin-left: 100px;
+        margin-top: -10px;
+        padding: 3.9px;
+      }
+    </style>
+    <!-- <title>Attendence Management system</title> -->
+</head>
+<body>
+    <!-- <h1 class="text-center">Hello world</h1> -->
+    <section class="home">
+        <?php   
+        require "header.php"
+        ?>
+
+<div class="container" id="large-screen">
+  <h1 class="text-center pe-5 pt-5 text-warning">Join us today</h1>
+  <form action="#" id="joinform" class="text-light">
+    <div class="row">
+      <div class="col-5">
+        
+        <label class="form-label" for="fname">First name:</label><br>
+        <input class="form-control" type="text" name="fname"><br>
+        <label class="form-label" for="lname">last name:</label><br>
+        <input class="form-control" type="text" name="lname"><br>
+        <label class="form-label"  for="email">Email:</label><br> 
+        <input class="form-control" type="email" name="email"><br>
+        <label class="form-label"  for="uid">id:</label><br> 
+        <input class="form-control" type="number" name="uid"><br>
+        
+      </div>
+      
+      <div class="col-5">
+        
+      <label class="form-label" for="uname">Profile:</label>
+    <input class="form-control" type="file" name="uname">
+        <label class="form-label" for="uname">Username:</label><br>
+        <input class="form-control" type="text" name="uname"><br>
+        <label class="form-label" for="pass">Password:</label><br>
+        <input class="form-control" type="password" name="pass"> <br>
+        <label class="form-label" for="">Re-enter Password:</label><br>
+        <input class="form-control" type="password" name=""><br>
+        <label class="form-label" for="gender">Gender</label><br>
+        <label class="form-label " for="">M</label>
+        <input class="" type="radio" name="gender" value="M" id="">
+        <label class="form-label" for="">F</label>
+        <input class="" type="radio" name="gender" value="F" id=""><br>
+        <div class="form-check mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember" id="check1"><span>I agree to all <a href="#" style="color: white;">terms & condition</a></span> 
+      </label>
+    </div>
+      </div>
+      
+        
+        <div class="col-2 ps-5 pt-4">
+          <br>
+          
+          <!-- <input class="" type="submit" value="Join" name="submit" class="btn btn-warning w-100"> -->
+         
+          
+        </div>
+        <input id="next4" class="btn btn-warning h-25" type="submit" value="Create account" name="submit" disabled>
+        <br> <br>
+         <a class="btn btn-danger " href="log.php">Arleady users, Log in here</a>
+      </div>
+      
+    </form>
+
+  </div>
+  <!-- another form for small screen -->
+  <div class="small-form">
+  <br><br><br><br>
+  <form action="#" method="">
+    <div class="form" id="form3">
+      <br>
+      <h4 class="text-warning" style="margin-left: 0; text-align: center;">Join Us to day!</h4><br>
+      <label class="form-label" for="fname">First name:</label><br>
+      <input class="form-control" type="text" name="fname" required><br>
+   <label class="form-label" for="lname">last name:</label><br>
+        <input class="form-control" type="text" name="lname" required><br>
+        <label class="form-label"  for="email">Email:</label><br> 
+        <input class="form-control" type="email" name="email" required><br>
+        <label class="form-label"  for="uid">id:</label><br> 
+        <input class="form-control" type="number" name="uid" required><br>
+        <label class="form-label" for="uname">Profile:</label><br>
+    <input class="form-control" type="file" name="uname"><br>
+   <button name="" class="btn btn-success" id="next">Next</button><br><br>
+   <span>Arleady users,<a class=" " href="log.php"> Login here</a></span>
+   <br>
+ </div>
+ </form>
+ <br>
+ <form action="#" method="">
+  <div class="form" id="form2" style="display: none;"><br>
+    
+    <label class="form-label" for="uname">Username:</label><br>
+    <input class="form-control" type="text" name="uname"><br>
+    <label class="form-label" for="pass">Password:</label><br>
+    <input class="form-control" type="password" name="pass"> <br>
+    <label class="form-label" for="">Re-enter Password:</label><br>
+    <input class="form-control" type="password" name=""><br>
+    <label for="form-label">Gender</label><br>
+    <select name="gender" id="gender" class="form-control">
+      <option value="female">Female</option>
+      <option value="male">Male</option>
+    </select> <br>
+    <div class="form-check mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember" id="check"><span>I agree to all <a href="#">terms & condition</a></span> 
+      </label>
+    </div>
+ <button name="" class="btn btn-success" id="next1" onclick="next()">Back</button>
+  <input type="submit" name="submit" class="btn btn-warning" id="next3" onclick="next()" style="margin-left: 20px;" value="Create Account" disabled>
+ </div>
+ </form>
+</div>
+<button style="border-radius: 8px;">
+<a href="index.html">Go Back</a>
+</button>
+
+  
+  
+  
+</section>
+
+<script src="bootstrap/js/bootstrap.js"></script>
+<script>
+   var nextbtn = document.getElementById('next')
+   var form2= document.getElementById('form2')
+   var form3 = document.getElementById('form3')
+   var create = document.getElementById('create')
+   var btncreate8 = document.getElementById('btncreate8')
+   var btncreate1 = document.getElementById('btncreate1')
+   var check = document.getElementById('check')
+   var check1 = document.getElementById('check1')
+   var check6 = document.getElementById('check6')
+   var create2 = document.getElementById('next3')
+   var create3 = document.getElementById('next4')
+   var create3 = document.getElementById('next1')
+
+   nextbtn.onclick = function(){
+    form3.style.display="none";
+    form2.style.display="block";
+   }
+   create3.onclick = function(){
+    form3.style.display="block";
+    form2.style.display="none";
+
+    }
+    check.onclick = function(){
+      if (create2.disabled==true) {
+         create2.disabled=false;
+      }
+      else{
+        create2.disabled=true;
+      }
+    }
+  check1.onclick = function(){
+    if (create3.disabled==false) {
+      create3.disabled==true;
+    }
+    else{
+      create.disabled==false;
+    }
+  }
+
+</script>
+</body>
+</html>
+
